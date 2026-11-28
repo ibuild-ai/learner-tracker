@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Learner Tracker</title>
+</head>
+<body>
+    <header>
+        <h1>Learner Tracker</h1>
+    </header>
+    <main>
+    <h2>Add A Learner</h2>
+    <form id="learner-form">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="First Name Last Name" required>
+        <br>
+        <label for"contact">Contact:</label>
+        <input type="text" id="contact" name="contact" placeholder="+234 801 234 5678" required>
+        <br>
+        <label for="status">Status:</label>
+        <select id="status" name="status" required>
+            <option value="">Select Status</option>
+            <option value="signed up">Signed Up</option>
+            <option value="started">Started</option>
+            <option value="active">Active</option>
+            <option value="dropped">Dropped</option>
+        </select>
+        <br>
+        <button type="submit">Add Learner</button>
+        <br>
+        <h2>Learners</h2>
+        <table id="learner-table">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Contact</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Ada Testperson</td>
+                    <td>07000000001</td>
+                    <td>Active</td>
+                </tr>
+                <tr>
+                    <td>Bayo Sample</td>
+                    <td>07000000002</td>
+                    <td>Started</td>
+                </tr>
+            </tbody>
+        </table>
+    </form>
+    </main>
