@@ -5,6 +5,7 @@
     <title>Learner Tracker</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
 </head>
 <body>
     <header>
@@ -16,25 +17,27 @@
 
     <form id="learner-form">
         <label for="name">Name:</label>
-        <input type="text" id="name" name="name" placeholder="First Name Last Name" required>
+        <input type="text" id="name" name="name" placeholder="First Name Last Name" >
     
 
         <label for"contact">Contact:</label>
-        <input type="text" id="contact" name="contact" placeholder="+234 801 234 5678" required>
+        <input type="text" id="contact" name="contact" placeholder="+234 801 234 5678">
 
 
         <label for="status">Status:</label>
-        <select id="status" name="status" required>
+        <select id="status" name="status">
             <option value="">Select Status</option>
-            <option value="signed up">Signed Up</option>
-            <option value="started">Started</option>
-            <option value="active">Active</option>
-            <option value="dropped">Dropped</option>
+            <option value="Signed up">Signed Up</option>
+            <option value="Started">Started</option>
+            <option value="Active">Active</option>
+            <option value="Dropped">Dropped</option>
         </select>
       
         <button type="submit">Add Learner</button>
       
     </form>
+
+    <p id="form-message" class="message"></p>
     </section>
 
     <section>
@@ -48,17 +51,7 @@
                     <th>Status</th>
                 </tr>
             </thead>
-            <tbody>
-                <tr>
-                    <td>Ada Testperson</td>
-                    <td>07000000001</td>
-                    <td>Active</td>
-                </tr>
-                <tr>
-                    <td>Bayo Sample</td>
-                    <td>07000000002</td>
-                    <td>Started</td>
-                </tr>
+            <tbody id="learner-rows">
             </tbody>
         </table>
     </section>
