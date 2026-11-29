@@ -1,0 +1,133 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fb;
+    color: #0b1220
+}
+
+header {
+    background-color: #ffffff;
+    padding: 16px 24px;
+    border-bottom: 2px solid #d9dfea;
+}
+
+header h1{
+    font-size: 24px;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+    padding: 24px;
+}
+
+
+section {
+    background-color: #ffffff;
+    border: 2px solid #d9dfea;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+
+section:first-child {
+    flex: 0 0 300px;
+}
+
+section:last-child {
+    flex: 1;
+}
+
+h2 {
+    font-size: 18px;
+    margin-top: 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-size: 14px;
+    color: #5b6478;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+input, select {
+    padding: 10px;
+    border: 2px solid #d9dfea;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+button {
+    margin-top: 18px;
+    padding: 12px;
+    background-color: #2f5bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2449d6;
+}
+
+.message.success {
+    color: #1b8a4b;
+    font-weight: bold;
+}
+
+.message.error {
+    color: #c62828;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+th { 
+    color: #5b6478;
+    padding: 12px;
+    text-align: left;
+    border-bottom: 2px solid #d9dfea;;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #eef1f7;
+}
+
+@media screen and (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+    section:first-child {
+        flex: auto;
+        width: 100%;
+    }
+    section:last-child {
+        overflow-x: auto;
+        width: 100%;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+}
